@@ -1,6 +1,1 @@
-{
-  "version": "8.9.4",
-  "url": "https://github.com/jcrisp96/AutoRip/releases/download/v8.9.4/dvd-auto-rip-v8.9.4.zip",
-  "sha256": "3e6da531ac9868a50716da1b057fe1d185b26664ec65918d563e2ff935033cc4",
-  "notes": "The big one: a new face (Shelf-first collection wall, Now Ripping hero, Help room, warm listening-room theme, real app icon), Marathon Mode with a confidence gate and holding pile, verify-the-output checks, encode quiet hours + per-disc encode tonight, the collection catalog with per-item value estimates and a gap finder, the AI disc rescue (log-first diagnosis, fix library, approve-and-undo fix trials, your choice of Claude/OpenAI/Gemini), Tool Doctor one-click installs from official sources, finished phone alerts (webhook route), library backup/move-PC export, and an installer that works from the zip with no config file. Settings, library and catalog are never touched by the update."
-}
+{"version": "9.0", "url": "https://github.com/jcrisp96/AutoRip/releases/download/v9.0/dvd-auto-rip-v9.0.zip", "sha256": "febe2df108f6657995f050bd36488ce8b016fb290ca14f790775a8d62330c9f8", "notes": "Cut selection with runtime-verified edition tags, patient 60-second popup + auto-review list, manual queue controls, cross-checking metadata chain, ffmpeg as a managed tool, AI features on your own key, report cards, Plex scan on encode. Settings, library and catalog are never touched by the update."}
